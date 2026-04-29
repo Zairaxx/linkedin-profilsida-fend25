@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LinkedIn-style Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <!-- Login Form -->
+  <div class="login-form">
+     <div>
+      <input type="text" placeholder="Username" id="username" />
+      <input type="password" placeholder="Password" id="password" />
+      <button onclick="login()">Login</button>
+    </div>
+    <span id="login-status"></span>
+  </div>
+
+  <!-- Banner image section -->
+  <div class="banner" style="background-image: url('https://marketplace.canva.com/EAE7AbabFNY/1/0/1600w/canva-blue-gold-elegant-minimalist-digital-marketer-linkedin-banner-yFznKtTfH0U.jpg');"></div>
+
+  <div class="profile-container">
+    <img src="https://i.ytimg.com/vi/6mOcNbLXhqk/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLASGRqrq-UeirbykA5j6HRCt9GEvg" alt="Profile Image" class="profile-image" id="profile-img">
+    
+    <div class="profile-info">
+      <h1 id="full-name">Jane Doe</h1>
+      <p id="headline">Frontend Developer | UI/UX Designer</p>
+      <p id="location">Stockholm, Sweden</p>
+      <p>
+        <a href="mailto:jane@example.com" id="email">jane@example.com</a> |
+        <a href="#" id="website">janedoe.dev</a>
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>About</h2>
+      <p id="about-text">
+        Passionate frontend developer with 5+ years of experience building responsive and accessible web applications. 
+        Skilled in React, CSS, and accessibility best practices.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Experience</h2>
+      <div class="experience">
+        <h3>Senior Frontend Developer – TechCorp</h3>
+        <p>Jan 2021 – Present · Stockholm</p>
+        <p>Leading a team of developers to build a modern design system and component library.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <div class="education">
+        <h3>BSc in Computer Science – KTH</h3>
+        <p>2015 – 2018</p>
+        <p>Specialized in Human-Computer Interaction and frontend development.</p>
+      </div>
+    </div>
+
+    <div class="section skills">
+      <h2>Skills</h2>
+      <ul id="skills-list">
+        <li>React</li>
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>CSS</li>
+        <li>Figma</li>
+        <li>Accessibility</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>
+
